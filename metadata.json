@@ -1,0 +1,8 @@
+{
+  "name": "F1 Red Bull Showroom",
+  "description": "Exclusive and elegant Formula 1 Red Bull Showroom with interactive aerodynamics visualization, specifications, chat service, and marketing contacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
